@@ -5,7 +5,7 @@ export const TYPES = [
     color: "#7C5CFC",
     bgGrad: "linear-gradient(145deg, #7C5CFC 0%, #A78BFA 50%, #C4B5FD 100%)",
     tagline: "세상에 없는 이야기를 만들어내는 아이",
-    percent: 24,
+    highlight: "창의적 글쓰기 역량이 또래보다 앞서 있어요",
     traits: [
       "남들이 생각하지 못하는 독창적인 관점을 가지고 있어요",
       "상상력으로 이야기를 만들어내는 능력이 탁월해요",
@@ -21,7 +21,7 @@ export const TYPES = [
     color: "#0EA5A0",
     bgGrad: "linear-gradient(145deg, #0EA5A0 0%, #2DD4BF 50%, #6EE7D8 100%)",
     tagline: "궁금한 건 끝까지 파고드는 아이",
-    percent: 21,
+    highlight: "정보 이해력과 집중 독해력이 뛰어난 유형이에요",
     traits: [
       "새로운 지식을 흡수하는 속도와 깊이가 남달라요",
       "한번 관심을 가지면 전문가 수준으로 파고들어요",
@@ -37,7 +37,7 @@ export const TYPES = [
     color: "#F97316",
     bgGrad: "linear-gradient(145deg, #F97316 0%, #FB923C 50%, #FDBA74 100%)",
     tagline: "사람의 마음을 움직이는 아이",
-    percent: 30,
+    highlight: "언어 표현력과 공감 능력이 또래 중 상위권이에요",
     traits: [
       "자기 생각을 표현하는 데 거침이 없어요",
       "또래 사이에서 자연스럽게 리더 역할을 해요",
@@ -53,7 +53,7 @@ export const TYPES = [
     color: "#3B82F6",
     bgGrad: "linear-gradient(145deg, #3B82F6 0%, #60A5FA 50%, #93C5FD 100%)",
     tagline: "차근차근 생각의 힘이 강한 아이",
-    percent: 25,
+    highlight: "논리적 사고력과 비판적 읽기 능력이 돋보여요",
     traits: [
       "논리적으로 따져보고 판단하는 능력이 뛰어나요",
       "꼼꼼하고 체계적인 사고방식을 가지고 있어요",

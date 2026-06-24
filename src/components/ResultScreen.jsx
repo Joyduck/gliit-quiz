@@ -70,7 +70,7 @@ export default function ResultScreen({ typeIndex, onCTA }) {
           ))}
         </div>
         <div style={S.sharePct}>
-          전체 참여자 중 <strong>{t.percent}%</strong>가 이 유형
+          ✨ {t.highlight}
         </div>
         <div style={S.shareWatermark}>gliit.me</div>
       </div>
