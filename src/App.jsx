@@ -11,6 +11,7 @@ export default function App() {
   const [screen, setScreen] = useState("intro");
   const [qi, setQi] = useState(0);
   const [scores, setScores] = useState([0, 0, 0, 0]);
+  const [answers, setAnswers] = useState(() => Array(QUESTIONS.length).fill(null));
   const [result, setResult] = useState(0);
   const q3TypeRef = useRef(null);
   const ref = useRef(null);
@@ -19,11 +20,15 @@ export default function App() {
 
   const top = () => { if (ref.current) ref.current.scrollTop = 0; };
 
-  const answer = (type) => {
+  const answer = (type, text) => {
     const s = [...scores];
     const weight = WEIGHTED.has(qi) ? 2 : 1;
     s[type] += weight;
     setScores(s);
+
+    const a = [...answers];
+    a[qi] = text;
+    setAnswers(a);
 
     if (qi === 2) q3TypeRef.current = type;
 
@@ -49,7 +54,7 @@ export default function App() {
       )}
       {screen === "loading" && <LoadingScreen />}
       {screen === "result" && <ResultScreen typeIndex={result} onCTA={() => { setScreen("contact"); top(); }} />}
-      {screen === "contact" && <ContactScreen typeIndex={result} />}
+      {screen === "contact" && <ContactScreen typeIndex={result} answers={answers} />}
     </div>
   );
 }

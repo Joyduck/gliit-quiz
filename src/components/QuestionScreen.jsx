@@ -25,7 +25,7 @@ export default function QuestionScreen({ index, question, onAnswer, total }) {
   const pick = (i) => {
     if (selected !== null) return;
     setSelected(i);
-    setTimeout(() => onAnswer(shuffled[i].type), 350);
+    setTimeout(() => onAnswer(shuffled[i].type, shuffled[i].text), 350);
   };
 
   const pct = (index / total) * 100;

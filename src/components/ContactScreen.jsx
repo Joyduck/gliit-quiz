@@ -3,7 +3,7 @@ import { TYPES } from "../data/types";
 import { S } from "../styles";
 import { submitLead } from "../api/submitLead";
 
-export default function ContactScreen({ typeIndex }) {
+export default function ContactScreen({ typeIndex, answers }) {
   const t = TYPES[typeIndex];
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -18,7 +18,7 @@ export default function ContactScreen({ typeIndex }) {
     if (!valid || submitting) return;
     setSubmitting(true);
     try {
-      await submitLead({ name, email, grade, typeName: t.name });
+      await submitLead({ name, email, grade, typeName: t.name, answers });
       setDone(true);
     } catch {
       alert("제출 중 오류가 발생했습니다. 다시 시도해주세요.");
